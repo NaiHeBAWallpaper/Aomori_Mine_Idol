@@ -1,3 +1,5 @@
+![Aomori Mine (Idol) wallpaper preview](assets/loading.jpg)
+
 # Aomori Mine (Idol)
 
 A Blue Archive web wallpaper for Wallpaper Engine.
